@@ -1,0 +1,73 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voluntariado — Rede de Combate ao Câncer</title><link rel="stylesheet" href="styles.css"></head><body><header class="header"><div class="container header-inner"><a href="index.html"><img class="logo" src="images/logo-ong.webp" alt="Rede de Combate ao Câncer"></a><nav class="nav"><a class="" href="index.html">História</a><a class="" href="projetos.html">Projetos</a><a class="" href="como-ajudar.html">Como ajudar</a><a class="" href="outubro-rosa.html">Outubro Rosa</a><a class="active" href="voluntariado.html">Voluntariado</a></nav></div></header><main>
+<section class="page-hero"><div class="container"><div class="eyebrow">Voluntariado</div><h1>Faça parte da <span>Rede.</span></h1><p>Seu tempo e sua disposição podem ajudar a fortalecer as ações da Rede de Combate ao Câncer.</p></div></section>
+<section class="section"><div class="container volunteer-layout">
+<div class="volunteer-intro"><div class="eyebrow">Inscrição</div><h2>Olá, preencha seus dados para realizar sua <span>inscrição.</span></h2><p>Conte um pouco sobre você para dar o primeiro passo para fazer parte do trabalho voluntário da Rede.</p><div class="volunteer-note"><strong>Por que ser voluntário?</strong><p>As voluntárias ajudam nas ações da Rede e também na produção de massas, doces, tortas, mini pizzas e outros produtos.</p></div></div>
+<form class="volunteer-form" id="volunteerForm" action="#" method="post">
+<h3>Seus dados</h3>
+<label>Nome Completo <b>*</b><input type="text" name="nome" required></label>
+<label>E-mail <b>*</b><input type="email" name="email" required></label>
+<div class="form-row"><label>Data de Nascimento <b>*</b><input type="date" name="nascimento" required></label><label>Celular Principal <b>*</b><input type="tel" name="celular" required></label></div>
+<div class="form-row"><label>Telefone Residencial<input type="tel" name="telefone"></label><fieldset><legend>Gênero <b>*</b></legend><label class="radio"><input type="radio" name="genero" value="masculino" required> Masculino</label><label class="radio"><input type="radio" name="genero" value="feminino"> Feminino</label></fieldset></div>
+<button class="btn primary" type="submit">Enviar inscrição</button>
+</form>
+<div class="volunteer-success" id="volunteerSuccess" hidden role="status" aria-live="polite">
+  <div class="success-mark" aria-hidden="true">✓</div>
+  <div class="eyebrow">Inscrição concluída</div>
+  <h2>Obrigado por se voluntariar para ajudar a Rede de Combate ao Câncer!</h2>
+  <p>Recebemos sua inscrição. Nossa equipe entrará em contato com você em breve.</p>
+  <p class="success-note">Sua disposição em fazer parte dessa causa é muito importante para nós. 💗</p>
+</div>
+</div></section>
+
+<section class="section white">
+  <div class="container">
+    <div class="volunteer-donation-grid">
+      <div class="volunteer-donation-card">
+        <div class="eyebrow">Uma forma de contribuir</div>
+        <h2>Voluntariar também é <span>doar.</span></h2>
+        <p>Mesmo que você não possa atuar como voluntário, também pode fortalecer o trabalho da Rede por meio de uma contribuição via Pix.</p>
+        <div class="pix-key">
+          <span>Chave Pix</span>
+          <strong>05.241.760/0001-04</strong>
+        </div>
+      </div>
+
+      <div class="donation-impact-card">
+        <div class="eyebrow">Sua ajuda faz a diferença</div>
+        <h2>Veja o que sua doação pode <span>ajudar a oferecer.</span></h2>
+        <p class="donation-impact-intro">Cada contribuição fortalece o apoio oferecido aos pacientes e suas famílias.</p>
+        <div class="impact-list">
+          <div class="impact-item">
+            <strong>R$ 5</strong>
+            <span>Ajuda na compra de 1 unidade de leite.</span>
+          </div>
+          <div class="impact-item">
+            <strong>R$ 20</strong>
+            <span>Ajuda na compra de 1 pacote de arroz.</span>
+          </div>
+          <div class="impact-item">
+            <strong>R$ 50</strong>
+            <span>Ajuda a compor uma cesta básica.</span>
+          </div>
+        </div>
+        <small>Exemplos ilustrativos de contribuição. Os itens e valores podem variar conforme os preços e as necessidades da Rede.</small>
+      </div>
+    </div>
+  </div>
+</section>
+</main><footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="images/logo-ong.webp" alt="Logo"><div><b>Rede de Combate ao Câncer</b><br><span style="font-size:12px;color:var(--muted)">Força, fé e esperança.</span></div></div><div><h4>Navegação</h4><a href="index.html">História</a><a href="projetos.html">Projetos</a><a href="como-ajudar.html">Como ajudar</a></div><div><h4>Rede</h4><a href="outubro-rosa.html">Outubro Rosa</a><a href="voluntariado.html">Voluntariado</a><p>Santa Cruz do Rio Pardo — SP</p></div></div><div class="container copyright">© 2026 Rede de Combate ao Câncer. Todos os direitos reservados.</div></footer>
+<script>
+(() => {
+  const form = document.getElementById('volunteerForm');
+  const success = document.getElementById('volunteerSuccess');
+  if (!form || !success) return;
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    form.hidden = true;
+    success.hidden = false;
+    success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();
+</script>
+</body></html>

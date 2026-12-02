@@ -1,0 +1,13 @@
+SITE — REDE DE COMBATE AO CÂNCER
+
+Como abrir:
+1. Extraia o ZIP mantendo a estrutura das pastas.
+2. Abra index.html em um navegador.
+
+Páginas incluídas: História/início, Projetos, Como ajudar, Outubro Rosa e Voluntariado.
+O jogo Voluntários em Ação está incorporado na página inicial.
+O áudio do podcast e as imagens fornecidas estão incluídos em audio/ e images/.
+
+Ajuste realizado: removidas a borda branca, a sombra e os cantos arredondados do contêiner externo do jogo.
+
+Observação: fontes do Google Fonts e links externos precisam de conexão com a internet. O site foi empacotado com os arquivos disponíveis nesta conversa; confira o conteúdo e os caminhos dos arquivos ao extrair.
